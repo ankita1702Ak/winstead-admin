@@ -18,7 +18,7 @@ async function request<T>(
 ): Promise<T> {
   const isMultipart = isFormData(options?.body);
 
-  const res = await fetch(`${API_URL}${path}`, {
+  const res = await fetch(`${API_URL}${path}`, {  
     ...options,
     headers: {
       ...getAuthHeaders(),
